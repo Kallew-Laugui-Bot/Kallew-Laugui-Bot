@@ -46,7 +46,7 @@
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" />
   <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="32" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=aws" height="32" alt="AWS" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" />
   <img width="8" />
@@ -63,12 +63,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="32" alt="Lua" />
 </p>
 
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kallew-Laugui-Bot&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Kallew-Laugui-Bot&layout=compact&card_width=320&langs_count=6&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
-</p>
+### Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/output/snake.svg" alt="Contribution Snake" />
