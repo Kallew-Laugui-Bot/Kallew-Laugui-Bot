@@ -24,7 +24,7 @@
 
 ```ts
 const kallew = {
-  location: "Luxembourg 🇱🇺",
+  location: "Brazil 🇧🇷",
   codingSince: 2018,
   focus: [
     "High-performance backends & low-latency infrastructure",
