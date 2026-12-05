@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/main/assets/kallew-hud.svg" alt="Kallew Cyber HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/main/assets/kallew-hud.svg?v=2" alt="Kallew Cyber HUD" width="100%" />
 </p>
 
 <div align="center">
