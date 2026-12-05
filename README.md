@@ -61,10 +61,6 @@ const kallew = {
 ### Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kallew-Laugui-Bot&bg_color=0D1117&color=38BDF8&line=00D4FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Kallew-Laugui-Bot&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </p>
 
