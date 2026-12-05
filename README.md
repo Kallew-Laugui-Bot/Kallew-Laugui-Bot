@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/main/assets/kallew-hud.svg?v=2" alt="Kallew Cyber HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/main/assets/kallew-terminal.svg?v=1" alt="Kallew Cyber Terminal" width="100%" />
 </p>
 
 <div align="center">
@@ -21,21 +21,9 @@
 ---
 
 ### About Me
-
-```ts
-const kallew = {
-  location: "Brazil 🇧🇷",
-  codingSince: 2018,
-  focus: [
-    "High-performance backends & low-latency infrastructure",
-    "Autonomous AI agents & developer tooling",
-    "FiveM, RedM & Discord automation ecosystems",
-    "Full-stack web platforms & cloud architecture",
-  ],
-  founded: ["Laugui (@LauguiSolutions)", "LauguiBot", "DsCloud"],
-  philosophy: "Turning bugs into features and ideas into scalable systems.",
-};
-```
+- **Building since 2018:** Focused on low-latency backends, distributed systems, and scalable cloud architecture.
+- **What I craft:** Autonomous AI agents, FiveM/RedM & Discord automation ecosystems, and high-availability SaaS platforms.
+- **Founder:** Creator of **Laugui** (`@LauguiSolutions`), **LauguiBot**, and **DsCloud**.
 
 ---
 
