@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="900" height="80" role="img" aria-label="Animated Cyber Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0066FF" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#0f172a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,36 C180,72 360,0 540,36 C720,72 820,18 900,36 L900,80 L0,80 Z" fill="url(#waveGrad1)" opacity="0.35">
+    <animate attributeName="d"
+      values="M0,36 C180,72 360,0 540,36 C720,72 820,18 900,36 L900,80 L0,80 Z;
+              M0,36 C180,0 360,72 540,36 C720,0 820,58 900,36 L900,80 L0,80 Z;
+              M0,36 C180,72 360,0 540,36 C720,72 820,18 900,36 L900,80 L0,80 Z"
+      dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44 L900,80 L0,80 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d"
+      values="M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44 L900,80 L0,80 Z;
+              M0,48 C220,76 420,16 660,48 C780,66 850,28 900,44 L900,80 L0,80 Z;
+              M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44 L900,80 L0,80 Z"
+      dur="5.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44" fill="none" stroke="url(#waveGrad1)" stroke-width="1.8">
+    <animate attributeName="d"
+      values="M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44;
+              M0,48 C220,76 420,16 660,48 C780,66 850,28 900,44;
+              M0,48 C220,16 420,76 660,40 C780,22 850,52 900,44"
+      dur="5.5s" repeatCount="indefinite"/>
+  </path>
+</svg>
