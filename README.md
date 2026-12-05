@@ -65,5 +65,5 @@ const kallew = {
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/output/snake.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </p>
