@@ -1,69 +1,68 @@
-<h1 align="center">Hey, I'm Kallew 👋</h1>
-
 <p align="center">
-  <strong>Developer & Systems Architect from Luxembourg 🇱🇺 · Founder at <a href="https://github.com/LauguiSolutions">Laugui</a></strong>
+  <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/main/banner_kallew.jpg" alt="Kallew" width="100%" />
 </p>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Writing+code+%26+architecting+systems+since+2018;Full-Stack+%E2%80%A2+Cloud+Infrastructure+%E2%80%A2+AI+%26+Automation;Based+in+Luxembourg+%F0%9F%87%B1%F0%9F%87%BA" alt="Typing SVG" />
+</div>
+
 <p align="center">
-  <a href="https://lauguibot.com">
-    <img src="https://img.shields.io/badge/Website-lauguibot.com-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
   <a href="https://discord.com/users/582030503247347722">
     <img src="https://img.shields.io/badge/Discord-Kallew-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://www.youtube.com/channel/UCtSB1J2I-Ww1IAp8RFbWE-w">
     <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
+  <a href="https://lauguibot.com">
+    <img src="https://img.shields.io/badge/Portfolio-lauguibot.com-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
 </p>
 
 ---
 
 ### About Me
-- **Building since 2018:** Turning complex infrastructure and automation challenges into scalable products.
-- **What I'm working on:** Cloud VPS infrastructure, autonomous AI agent pipelines, and high-performance SaaS ecosystems.
-- **Fun fact:** **LauguiBot** started as a side project and grew into a full ecosystem spanning bots, cloud hosting (**DsCloud**), and **Laugui**.
 
-### Organizations & Ecosystem
+```ts
+const kallew = {
+  location: "Luxembourg 🇱🇺",
+  codingSince: 2018,
+  focus: [
+    "High-performance backends & low-latency infrastructure",
+    "Autonomous AI agents & developer tooling",
+    "FiveM, RedM & Discord automation ecosystems",
+    "Full-stack web platforms & cloud architecture",
+  ],
+  founded: ["Laugui (@LauguiSolutions)", "LauguiBot", "DsCloud"],
+  philosophy: "Turning bugs into features and ideas into scalable systems.",
+};
+```
 
-| Organization | Role & Focus |
-| :--- | :--- |
-| **[Laugui (`@LauguiSolutions`)](https://github.com/LauguiSolutions)** | Parent technology group · Cloud infrastructure, automation & AI ecosystem |
-| **[LauguiBot (`@LauguiBot`)](https://github.com/LauguiBot)** | Bots, SaaS automation & management platforms for FiveM, RedM & Discord |
-| **[DsCloud (`@dscloudcampany`)](https://github.com/dscloudcampany)** | High-performance Cloud VPS, dedicated servers & application hosting |
+---
 
 ### Tech Stack
 
+**Languages**  
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" />
-  <img width="8" />
-  <img src="https://skillicons.dev/icons?i=py" height="32" alt="Python" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="32" alt="Next.js" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" />
-  <img width="8" />
-  <img src="https://skillicons.dev/icons?i=aws" height="32" alt="AWS" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="32" alt="MySQL" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="32" alt="C" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" alt="C++" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32" alt="C#" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="32" alt="Lua" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,go,lua,c,cpp,cs,bash,html,css&theme=dark" alt="Languages" />
 </p>
 
+**Frameworks & Runtime**  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express&theme=dark" alt="Frameworks & Runtime" />
+</p>
+
+**Cloud, Infra & Databases**  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,aws,cloudflare,postgres,mysql,redis,sqlite,git&theme=dark" alt="Cloud, Infra & Databases" />
+</p>
+
+---
+
 ### Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Kallew-Laugui-Bot&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kallew-Laugui-Bot/Kallew-Laugui-Bot/output/snake.svg" alt="Contribution Snake" />
