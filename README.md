@@ -23,7 +23,7 @@
 ### About Me
 - **Building since 2018:** Focused on low-latency backends, distributed systems, and scalable cloud architecture.
 - **What I craft:** Autonomous AI agents, FiveM/RedM & Discord automation ecosystems, and high-availability SaaS platforms.
-- **Founder:** Creator of **Laugui** (`@LauguiSolutions`), **LauguiBot**, and **DsCloud**.
+- **Founder:** Creator of **Laugui** (`@LauguiGroup`), **LauguiBot**, and **DsCloud**.
 
 ---
 
